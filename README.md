@@ -1,1 +1,1 @@
-# graph-patterns:
+# graph-patterns
